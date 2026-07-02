@@ -459,37 +459,9 @@
 
 </div>
 
-<!-- Firebase (mektup senkronu için · isteğe bağlı) -->
-<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
-<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-database-compat.js"></script>
-
 <script>
-/* ============================================================
-   🔧 FIREBASE AYARI  —  mektupların İKİ telefonda anlık paylaşılması için
-   ------------------------------------------------------------
-   Buradaki değerleri kendi Firebase projenden doldur (README'de adımlar).
-   Boş bırakırsan oyun yine çalışır; mektuplar sadece o cihazda saklanır.
-   ============================================================ */
-const FIREBASE_CONFIG = {
-
-  apiKey: "AIzaSyA-.....",
-  authDomain: "nusakan-ca17d.firebaseapp.com",
-  databaseURL: "https://nusakan-ca17d-default-rtdb.firebaseio.com",
-  projectId: "nusakan-ca17d",
-  appId: "1:599812998410:web:4c018bc87756065f5166f3"
-
-};
-
-let fbDB=null;
-(function initFirebase(){
-  try{
-    if(FIREBASE_CONFIG.databaseURL && window.firebase){
-      firebase.initializeApp(FIREBASE_CONFIG);
-      fbDB=firebase.database();
-      console.log('Nusakan: bulut senkronu aktif ✦');
-    }
-  }catch(e){console.warn('Firebase başlatılamadı, yerel moda geçildi:',e);}
-})();
+/* Firebase kaldırıldı — mektuplar yalnızca açıldığı cihazda saklanır. */
+const fbDB=null;
 
 /* ============================================================
    ✍️  BİZE DAİR  —  ÖZEL ŞİİR / ŞARKI
